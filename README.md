@@ -2,6 +2,10 @@
 
 An MCP (Model Context Protocol) server that provides AI-powered analytics for OpenReplay sessions. This server enables LLMs to query and analyze user sessions through OpenReplay's API.
 
+<a href="https://glama.ai/mcp/servers/@lekt9/openreplay-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@lekt9/openreplay-mcp/badge" alt="OpenReplay Server MCP server" />
+</a>
+
 ## Authentication Methods
 
 ### API Key Authentication (Current)
